@@ -119,6 +119,12 @@ http://127.0.0.1:5000
 ```
 ## 🖥️ Dashboard preview
 
+![llm powered pdf analyzer](Screenshot/llmscreenshot1.png)
+
+![llm powered pdf analyzer](Screenshot/llmscreenshot2.png)
+
+
+
 ## 🔄 How It Works
 
 The application follows a Retrieval-Augmented Generation (RAG) workflow.
